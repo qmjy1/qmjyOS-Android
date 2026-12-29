@@ -1,3 +1,0 @@
-qmjyOS-Android CI trigger test
-Created after ci-smoke.yml was added.
-Expected result: GitHub Actions starts CI Smoke Test on push to main.
